@@ -1,4 +1,4 @@
-![Rob Ord, software engineer. London.](assets/banner.svg)
+![Rob Ord, software engineer. London, via Niseko.](assets/banner.svg)
 
 By day I'm a software engineer at **[Pharmica](https://www.pharmica.co.uk)**, the UK's #1 ranked online pharmacy on Trustpilot. I work on the infrastructure, monitoring and reliability behind a platform that has served over 2.25 million customers.
 
